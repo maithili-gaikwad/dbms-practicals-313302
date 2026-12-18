@@ -1,0 +1,26 @@
+SELECT SYSDATE AS current_sysdate FROM dual;
+
+SELECT CURRENT_DATE AS session_date FROM dual;
+
+SELECT SYSTIMESTAMP AS current_timestamp FROM dual;
+
+SELECT ADD_MONTHS(SYSDATE, 6) AS after_six_months FROM dual;
+
+SELECT MONTHS_BETWEEN(TO_DATE('2026-12-31', 'YYYY-MM-DD'), TO_DATE('2026-01-31', 'YYYY-MM-DD')) AS month_diff FROM dual;
+
+SELECT NEXT_DAY(SYSDATE, 'MONDAY') AS next_monday FROM dual;
+
+SELECT LAST_DAY(SYSDATE) AS month_end FROM dual;
+
+SELECT ROUND(SYSDATE, 'MONTH') AS rounded_month FROM dual;
+
+SELECT TRUNC(SYSDATE, 'YEAR') AS year_start FROM dual;
+
+SELECT EXTRACT(YEAR FROM SYSDATE) AS curr_year,
+       EXTRACT(MONTH FROM SYSDATE) AS curr_month,
+       EXTRACT(DAY FROM SYSDATE) AS curr_day
+FROM dual;
+
+SELECT TO_CHAR(SYSDATE, 'DD-MON-YYYY HH24:MI:SS') AS formatted_datetime FROM dual;
+
+SELECT TO_DATE('15-AUG-2026', 'DD-MON-YYYY') AS parsed_date FROM dual;
